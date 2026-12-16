@@ -796,27 +796,6 @@ body.bar-on .wa-float{opacity:1;visibility:visible;transform:none}
 .mock-tag{position:fixed;inset-inline-start:16px;bottom:16px;z-index:90;background:rgba(20,26,60,.88);color:#fff;font-size:12px;padding:6px 12px;border-radius:8px;pointer-events:none}
 @media(max-width:1000px){.about-grid{grid-template-columns:1fr}.six,.six.c4,.vm{grid-template-columns:repeat(2,minmax(0,1fr))}.br-g{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{display:none}}
 @media(max-width:720px){.six,.six.c4,.vm,.pkts{grid-template-columns:1fr}.pkt{padding:26px 22px 8px}}
-
-.x-art{padding:0}.x-art::before{display:none}
-.x-jc{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 40px 70px -40px rgba(38,72,138,.55);position:relative;z-index:1}
-.x-jc-h{display:flex;align-items:center;gap:10px;margin-bottom:18px}.x-jc-h b{font-size:20px;color:var(--ink)}.x-jc-h i{font-style:normal;margin-inline-start:auto;font-size:13px;color:var(--purple);background:var(--lav-2);padding:2px 12px;border-radius:999px;font-weight:600}
-.x-dot{width:10px;height:10px;border-radius:50%;background:var(--lilac);box-shadow:0 0 0 5px var(--lav)}
-.x-jl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.x-jl li{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:var(--bg)}
-.x-jl li>span{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none;background:#fff;color:var(--purple);border:1.5px solid var(--lilac)}
-.x-jl li.ok>span{background:var(--purple);color:#fff;border-color:var(--purple)}
-.x-jl b{display:block;font-size:16px;color:var(--ink);line-height:1.4}.x-jl small{font-size:13px;color:var(--muted)}
-.x-jl li.go{border-color:var(--lilac);background:var(--lav-2)}
-.x-bar{height:8px;border-radius:99px;background:var(--lav);margin-top:20px;overflow:hidden}.x-bar i{display:block;height:100%;width:75%;border-radius:99px;background:linear-gradient(to left,var(--purple),var(--lilac))}
-.x-jf{display:flex;justify-content:space-between;margin-top:10px;font-size:14px;color:var(--muted)}.x-jf b{color:var(--navy);font-size:18px}
-.x-chip{z-index:3}.x-svc{row-gap:18px}.x-feat{margin-bottom:0}.x-chip.a{right:-22px;bottom:-24px}.x-chip.b{left:-22px;top:-22px}
-.x-mk{position:absolute;inset:-34px -34px auto auto;width:150px;height:150px;background:url(../assets/img/mark.webp) center/contain no-repeat;opacity:.12;z-index:0}
-.x-feat .x-fp{background:linear-gradient(160deg,var(--lav),var(--lav-2));display:flex;align-items:center;justify-content:center;padding:30px;position:relative;min-height:260px}
-.x-fp::before{content:"";position:absolute;inset:0;background:url(../assets/img/mark.webp) center/70% no-repeat;opacity:.1}
-.x-fp div{position:relative;display:grid;gap:12px;width:100%;max-width:320px}
-.x-fp span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:10px;box-shadow:0 14px 28px -20px rgba(38,72,138,.5)}
-.x-fp span .ic{color:var(--purple)}
-
 /* ===== v4: new compositions, same identity (colors, type, pills, numbered cards) ===== */
 .hdr{background:rgba(255,255,255,.93)!important;box-shadow:0 1px 0 var(--line)}
 .x-head{max-width:720px;margin-bottom:40px}.x-head.c{margin-inline:auto;text-align:center}.x-head.c .lead{margin-inline:auto}
@@ -931,6 +910,78 @@ body.bar-on .wa-float{opacity:1;visibility:visible;transform:none}
 @media(max-width:1000px){.x-hero-in,.x-about,.x-us,.x-ct,.x-feat{grid-template-columns:1fr}.x-art{max-width:420px;margin:0 auto}.x-bento{grid-template-columns:repeat(2,minmax(0,1fr))}.x-svc,.x-pk,.x-steps,.x-br,.x-sec{grid-template-columns:repeat(2,minmax(0,1fr))}.x-pc.hot{transform:none}.x-stats-in{grid-template-columns:repeat(2,minmax(0,1fr))}.x-stats-in>div:nth-child(3){border-inline-start:0}.x-stats-in>div:nth-child(n+3){border-top:1px solid var(--line)}.x-us{padding:36px 26px}}
 @media(max-width:720px){.x-hero{padding-bottom:100px}.x-bento,.x-svc,.x-pk.on,.x-how,.x-diff,.x-us-l{grid-template-columns:1fr}.x-t.big,.x-t.wide{grid-column:auto;grid-row:auto}.x-how::before{display:none}.x-steps,.x-sec,.x-br{grid-template-columns:1fr 1fr}.x-s .big{font-size:44px}.x-feat>div{padding:28px 22px}.x-ct-l,.x-ct-r{padding:30px 22px}.x-chip.a{right:0}.x-art{padding-left:16px}}
 @media(max-width:420px){.x-steps,.x-sec,.x-br{grid-template-columns:1fr}}
+
+.bg-a{background:radial-gradient(40% 50% at 100% 0,rgba(217,191,240,.45),transparent 70%),radial-gradient(35% 45% at 0 100%,rgba(38,72,138,.08),transparent 70%),#fff;position:relative}
+.bg-b{background:linear-gradient(180deg,var(--lav-2),#EDE3F8);position:relative}
+.bg-b::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#D9BFF0 1.3px,transparent 1.5px);background-size:26px 26px;opacity:.55;-webkit-mask-image:linear-gradient(180deg,#000,transparent 60%);mask-image:linear-gradient(180deg,#000,transparent 60%);pointer-events:none}
+.bg-b>*{position:relative}
+.bg-n{background:linear-gradient(160deg,var(--navy),var(--navy-d) 70%);position:relative;overflow:hidden}
+.bg-n::before{content:"";position:absolute;inset:0;background:radial-gradient(45% 60% at 90% 0,rgba(164,105,196,.35),transparent 70%),url(../assets/img/mark-white.webp) 6% 100%/360px no-repeat;opacity:.9;pointer-events:none}
+.bg-n>*{position:relative}.bg-n .h2,.bg-n .lead{color:#fff}.bg-n .lead{opacity:.82}.bg-n .eyebrow{color:var(--lilac-l)}
+.bg-c{background:linear-gradient(180deg,#fff,var(--lav) 140%)}
+.bg-n .hl{background:linear-gradient(135deg,#B57AD6,#7B3A98)}
+.x-s{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);color:#fff;backdrop-filter:none}
+.x-s h3{color:#fff}.x-s p{color:rgba(255,255,255,.72)}.x-s .big{-webkit-text-stroke:1.5px var(--lilac-l)}
+.x-s:hover{background:linear-gradient(160deg,#7B3A98,#5A2670);border-color:transparent}
+.x-t,.x-card,.x-pc,.x-b,.x-sec div,.x-p{box-shadow:0 18px 40px -32px rgba(38,72,138,.5)}
+.x-t::after,.x-card::after{content:"";position:absolute;top:0;inset-inline:26px;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(to left,var(--purple),var(--lilac));opacity:.8}
+.x-card{position:relative;overflow:hidden}
+.x-t .ti,.x-card .ci,.x-p .pi{background:linear-gradient(135deg,#7B3A98,#A469C4);color:#fff;box-shadow:0 12px 22px -12px rgba(110,50,135,.8)}
+.x-t.lil{background:linear-gradient(160deg,#EBDDF8,#D9BFF0)}
+.x-t.lil .ti{background:var(--navy)}
+.x-p .big{left:22px;right:auto;inset-inline-end:auto}.x-p .pi{margin-bottom:56px}
+.x-sec div .ic{background:var(--lav-2);border-radius:14px;padding:8px;width:46px;height:46px}
+.x-hero h1 .hl{font-size:.7em;display:inline-block;margin-top:14px}
+.x-hero h1{font-size:clamp(34px,4.2vw,54px)}
+.x-map .nd text.l{text-anchor:end}
+.x-us{background:linear-gradient(150deg,var(--navy),var(--navy-d))}
+.reviews .rev-card,.reviews [class*="rev-c"]{box-shadow:0 18px 40px -30px rgba(38,72,138,.45)}
+.x-faq .qa{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:12px;padding:0 6px;border-bottom:1px solid var(--line)}
+.x-band{background:linear-gradient(135deg,#7B3A98,#5A2670 60%,#26488A)}
+
+.x-bar0{background:var(--navy-d);color:rgba(255,255,255,.85);font-size:13.5px}.x-bar0 .wrap{display:flex;gap:24px;justify-content:flex-start;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}.x-bar0 span:last-child{margin-inline-start:auto}
+.hdr{position:sticky!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.x-hero{padding-top:64px}
+.x-map{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 40px 70px -40px rgba(38,72,138,.5)}
+.x-map-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.x-map-h b{font-size:19px;color:var(--ink)}.x-map-h i{font-style:normal;font-size:13px;color:var(--purple);background:var(--lav-2);padding:2px 12px;border-radius:99px;font-weight:600}
+.x-map svg{width:100%;height:auto;display:block;border-radius:18px;background:var(--lav-2)}
+.x-map .fl{fill:none;stroke:var(--purple);stroke-width:2;stroke-dasharray:6 7;animation:xf 1.6s linear infinite}
+@keyframes xf{to{stroke-dashoffset:-26}}
+.x-map .nd circle{fill:#fff;stroke:var(--purple);stroke-width:3}.x-map .nd text{font-family:var(--f);font-size:16px;font-weight:700;fill:var(--ink);text-anchor:middle}.x-map .nd text.s{font-size:12.5px;font-weight:500;fill:var(--muted)}
+.x-map .main circle{fill:var(--purple);stroke:#fff}.x-map .main .pulse{fill:var(--lilac);opacity:.35;stroke:none;animation:xp 2s ease-out infinite;transform-origin:370px 320px}
+@keyframes xp{0%{transform:scale(.6);opacity:.5}100%{transform:scale(1.5);opacity:0}}
+.x-map-f{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.x-map-f span{background:var(--bg);border-radius:16px;padding:12px 16px;font-size:14px;color:var(--muted);line-height:1.5}.x-map-f b{display:block;font-size:24px;color:var(--purple)}
+.x-pil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.x-p{background:#fff;border:1px solid var(--line);border-radius:30px;padding:34px 30px 38px;position:relative;overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s}
+.x-p:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(110,50,135,.5)}
+.x-p .big{position:absolute;top:14px;inset-inline-end:22px;font-size:88px;font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--lav);direction:ltr}
+.x-p .pi{width:54px;height:54px;border-radius:18px;background:var(--lav-2);color:var(--purple);display:flex;align-items:center;justify-content:center;margin-bottom:60px}.x-p .pi .ic{width:26px;height:26px}
+.x-p h3{font-size:25px}.x-p p{margin-top:10px;color:var(--muted);font-size:16.5px}
+.x-p.mid{background:var(--navy);border:0;color:#fff;margin-top:-18px;margin-bottom:18px}.x-p.mid h3{color:#fff}.x-p.mid p{color:rgba(255,255,255,.82)}.x-p.mid .big{-webkit-text-stroke-color:rgba(255,255,255,.3)}.x-p.mid .pi{background:rgba(255,255,255,.14);color:#fff}
+.x-band{background:linear-gradient(135deg,#7B3A98,#5A2670);color:#fff;padding:54px 0}.x-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.x-band h2{color:#fff;font-size:clamp(24px,3vw,34px)}.x-band p{color:rgba(255,255,255,.85);margin-top:6px}
+@media(max-width:1000px){.x-pil{grid-template-columns:1fr}.x-p.mid{margin:0}.x-p .pi{margin-bottom:30px}}
+@media(max-width:720px){.x-bar0 span:nth-child(3){display:none}.x-hero{padding-top:40px}.x-map-f{grid-template-columns:1fr}}
+
+.x-art{padding:0}.x-art::before{display:none}
+.x-jc{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 40px 70px -40px rgba(38,72,138,.55);position:relative;z-index:1}
+.x-jc-h{display:flex;align-items:center;gap:10px;margin-bottom:18px}.x-jc-h b{font-size:20px;color:var(--ink)}.x-jc-h i{font-style:normal;margin-inline-start:auto;font-size:13px;color:var(--purple);background:var(--lav-2);padding:2px 12px;border-radius:999px;font-weight:600}
+.x-dot{width:10px;height:10px;border-radius:50%;background:var(--lilac);box-shadow:0 0 0 5px var(--lav)}
+.x-jl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.x-jl li{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:var(--bg)}
+.x-jl li>span{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none;background:#fff;color:var(--purple);border:1.5px solid var(--lilac)}
+.x-jl li.ok>span{background:var(--purple);color:#fff;border-color:var(--purple)}
+.x-jl b{display:block;font-size:16px;color:var(--ink);line-height:1.4}.x-jl small{font-size:13px;color:var(--muted)}
+.x-jl li.go{border-color:var(--lilac);background:var(--lav-2)}
+.x-bar{height:8px;border-radius:99px;background:var(--lav);margin-top:20px;overflow:hidden}.x-bar i{display:block;height:100%;width:75%;border-radius:99px;background:linear-gradient(to left,var(--purple),var(--lilac))}
+.x-jf{display:flex;justify-content:space-between;margin-top:10px;font-size:14px;color:var(--muted)}.x-jf b{color:var(--navy);font-size:18px}
+.x-chip{z-index:3}.x-svc{row-gap:18px}.x-feat{margin-bottom:0}.x-chip.a{right:-22px;bottom:-24px}.x-chip.b{left:-22px;top:-22px}
+.x-mk{position:absolute;inset:-34px -34px auto auto;width:150px;height:150px;background:url(../assets/img/mark.webp) center/contain no-repeat;opacity:.12;z-index:0}
+.x-feat .x-fp{background:linear-gradient(160deg,var(--lav),var(--lav-2));display:flex;align-items:center;justify-content:center;padding:30px;position:relative;min-height:260px}
+.x-fp::before{content:"";position:absolute;inset:0;background:url(../assets/img/mark.webp) center/70% no-repeat;opacity:.1}
+.x-fp div{position:relative;display:grid;gap:12px;width:100%;max-width:320px}
+.x-fp span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:10px;box-shadow:0 14px 28px -20px rgba(38,72,138,.5)}
+.x-fp span .ic{color:var(--purple)}
+
 </style>
 </head>
 <body>
@@ -961,7 +1012,7 @@ body.bar-on .wa-float{opacity:1;visibility:visible;transform:none}
 
 <a class="sr" href="#main">تخطَّ إلى المحتوى</a>
 <!-- 0 · HEADER -->
-<header class="hdr" id="hdr">
+<div class="x-bar0"><div class="wrap"><span>المدينة المنورة · الأحد إلى الخميس</span><span class="ltr">+966 54 590 9919</span><span class="ltr">Investment@bmarsa.com</span></div></div><header class="hdr" id="hdr">
   <div class="wrap hdr-in">
     <a class="logo-link" href="#top" aria-label="مرسى الأعمال — أعلى الصفحة">
       <span class="logo-img u-logo" role="img" aria-label="مرسى الأعمال Business Harbor"></span>
@@ -994,45 +1045,50 @@ body.bar-on .wa-float{opacity:1;visibility:visible;transform:none}
 <p class="sub h-in a3">فريق يرافقك من الاستشارة الأولى حتى بدء النشاط، باستشارة قريبة منك وتنفيذ مباشر على أرض المملكة.</p>
 <div class="x-ctas h-in a4"><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>احجز استشارتك</span></a><a class="btn btn-outline" href="#packages">اطّلع على الباقات</a></div>
 <div class="x-g"><svg class="st" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg><svg class="st" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg><svg class="st" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg><svg class="st" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg><svg class="st" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/></svg><span><b>4.9</b> · 201 تقييم على Google</span></div></div>
-<div class="x-art rv"><div class="x-jc"><div class="x-jc-h"><span class="x-dot"></span><b>رحلة التأسيس</b><i>شركة أجنبية · السعودية</i></div>
-<ul class="x-jl"><li class="ok"><span><svg class="ic"><use href="#i-check"/></svg></span><div><b>ترخيص الاستثمار</b><small>مكتمل</small></div></li><li class="ok"><span><svg class="ic"><use href="#i-check"/></svg></span><div><b>عقد التأسيس والسجل التجاري</b><small>مكتمل</small></div></li><li class="ok"><span><svg class="ic"><use href="#i-check"/></svg></span><div><b>الحساب البنكي</b><small>مكتمل</small></div></li><li class="go"><span>04</span><div><b>إقامة المستثمر</b><small>قيد المتابعة</small></div></li></ul>
-<div class="x-bar"><i></i></div><div class="x-jf"><span>جاهزية الشركة</span><b class="ltr">75%</b></div></div>
-<div class="x-chip a"><span class="n ltr">+15</span>عامًا في السوق السعودي</div><div class="x-chip b">ملكية أجنبية<small>تصل إلى 100%</small></div><span class="x-mk"></span></div></div></section>
+<div class="x-art rv"><div class="x-map"><div class="x-map-h"><b>من بلدك.. إلى المملكة</b><i>استشارة وتنفيذ</i></div>
+<svg viewBox="0 0 480 400" role="img" aria-label="خريطة ربط فروع مرسى الأعمال: لندن وإسطنبول والقاهرة والمدينة المنورة">
+<defs><pattern id="dg" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#D9BFF0"/></pattern></defs>
+<rect width="480" height="400" fill="url(#dg)" opacity=".7"/>
+<path class="fl" d="M82 82 C140 70 190 90 236 128"/><path class="fl" d="M236 140 C250 230 300 280 366 318"/><path class="fl" d="M196 268 C260 300 310 316 366 322"/>
+<g class="nd"><circle cx="80" cy="80" r="9"/><text x="80" y="58">لندن</text></g>
+<g class="nd"><circle cx="236" cy="134" r="11"/><text class="l" x="256" y="130">إسطنبول</text><text class="s l" x="256" y="150">استشارة</text></g>
+<g class="nd"><circle cx="194" cy="270" r="9"/><text x="194" y="300">القاهرة</text></g>
+<g class="nd main"><circle class="pulse" cx="370" cy="320" r="26"/><circle cx="370" cy="320" r="15"/><text x="370" y="280">المدينة المنورة</text><text class="s" x="370" y="364">المقر الرئيسي · التنفيذ</text></g></svg>
+<div class="x-map-f"><span><b class="ltr">+15</b>عامًا في السوق السعودي</span><span><b>100%</b>ملكية أجنبية تصل إلى</span></div></div></div></div></section>
 <section class="x-stats"><div class="wrap"><div class="x-stats-in rv">
 <div><div class="n ltr"><span class="js-count" data-to="2000">2,000</span><span class="plus">+</span></div><div class="l">شركة تم تأسيسها</div></div>
 <div><div class="n ltr"><span class="js-count" data-to="1300">1,300</span><span class="plus">+</span></div><div class="l">ملف ترخيص</div></div>
 <div><div class="n ltr"><span class="js-count" data-to="45">45</span><span class="plus">+</span></div><div class="l">دولة يخدمها عملاؤنا</div></div>
 <div><div class="n ltr"><span class="js-count" data-to="15">15</span><span class="plus">+</span></div><div class="l">عامًا من الخبرة</div></div></div></div></section>
-<section class="sec" id="about"><div class="wrap x-about">
-<div><div class="x-head"><span class="eyebrow rv">من نحن</span><h2 class="h2 rv d1">مرسى الأعمال.. <span class="hl">شريكك</span> في دخول السوق السعودي</h2><p class=lead>شركة استشارية متكاملة تدعم المستثمرين الدوليين في مراحل دخولهم إلى السوق السعودي، بدءًا من تأسيس الشركات وحتى الجاهزية التشغيلية والنمو المستدام.</p></div><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>احجز استشارتك</span></a></div>
-<div class="x-tabs rv d2"><div class="x-tabbar" role="tablist"><button class="on" data-t="0">رؤيتنا</button><button data-t="1">رسالتنا</button><button data-t="2">قيمنا</button></div>
-<div class="x-tabbody"><div class="x-pane on"><h3>رؤيتنا</h3><p>أن نكون الجهة الاستثمارية الأكثر موثوقية في دخول السوق وتطوير الأعمال للمستثمرين الدوليين في المملكة.</p></div>
-<div class="x-pane"><h3>رسالتنا</h3><p>تبسيط دخول السوق والنمو للمستثمرين من خلال الخبرة المتخصصة والإجراءات الواضحة وخدمات بمعايير متميزة.</p></div>
-<div class="x-pane"><h3>قيمنا</h3><div class="vals"><span>النزاهة</span><span>نجاح العملاء</span><span>التميّز</span><span>الكفاءة</span></div></div></div></div></div></section>
-<section class="sec" style="background:#fff" id="why"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">فرص الاستثمار والتملك الأجنبي</span><h2 class="h2 rv d1">لماذا <span class="hl">السعودية</span> وجهتك الاستثمارية القادمة؟</h2><p class=lead>سوق واسع وبيئة تنظيمية تتطور باستمرار، وفرص في قطاعات متعددة للمستثمر الأجنبي.</p></div>
+<section class="sec bg-a" id="about"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">من نحن</span><h2 class="h2 rv d1">مرسى الأعمال.. <span class="hl">شريكك</span> في دخول السوق السعودي</h2><p class=lead>شركة استشارية متكاملة تدعم المستثمرين الدوليين في مراحل دخولهم إلى السوق السعودي، بدءًا من تأسيس الشركات وحتى الجاهزية التشغيلية والنمو المستدام.</p></div>
+<div class="x-pil"><div class="x-p rv d1"><span class="big">01</span><span class="pi"><svg class="ic"><use href="#i-trend"/></svg></span><h3>رؤيتنا</h3><p>أن نكون الجهة الاستثمارية الأكثر موثوقية في دخول السوق وتطوير الأعمال للمستثمرين الدوليين في المملكة.</p></div>
+<div class="x-p mid rv d2"><span class="big">02</span><span class="pi"><svg class="ic"><use href="#i-bolt"/></svg></span><h3>رسالتنا</h3><p>تبسيط دخول السوق والنمو للمستثمرين من خلال الخبرة المتخصصة والإجراءات الواضحة وخدمات بمعايير متميزة.</p></div>
+<div class="x-p rv d3"><span class="big">03</span><span class="pi"><svg class="ic"><use href="#i-award"/></svg></span><h3>قيمنا</h3><div class="vals"><span>النزاهة</span><span>نجاح العملاء</span><span>التميّز</span><span>الكفاءة</span></div></div></div>
+<div style="text-align:center;margin-top:34px"><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>احجز استشارتك</span></a></div></div></section>
+<section class="sec bg-b" id="why"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">فرص الاستثمار والتملك الأجنبي</span><h2 class="h2 rv d1">لماذا <span class="hl">السعودية</span> وجهتك الاستثمارية القادمة؟</h2><p class=lead>سوق واسع وبيئة تنظيمية تتطور باستمرار، وفرص في قطاعات متعددة للمستثمر الأجنبي.</p></div>
 <div class="x-bento">
 <div class="x-t big rv"><div class="bn">100<i>%</i></div><h3>تملّك أجنبي يصل إلى 100%</h3><p>في الأنشطة المتاحة، وفق نظام الاستثمار.</p></div>
 <div class="x-t  rv"><span class="ti"><svg class="ic"><use href="#i-trend"/></svg></span><h3>اقتصاد متنامٍ</h3><p>فرص في قطاعات متنوعة وطلب متزايد.</p></div><div class="x-t  rv"><span class="ti"><svg class="ic"><use href="#i-shield"/></svg></span><h3>بيئة داعمة للأعمال</h3><p>أنظمة واضحة ومسارات للمستثمر الأجنبي.</p></div>
 <div class="x-t lil rv"><span class="ti"><svg class="ic"><use href="#i-bld"/></svg></span><h3>التملك العقاري</h3><p>إمكانية التملك والاستثمار العقاري وفق الأنظمة.</p></div><div class="x-t  rv"><span class="ti"><svg class="ic"><use href="#i-award"/></svg></span><h3>الإقامة المميزة</h3><p>مسارات إقامة للمستثمرين وعائلاتهم.</p></div>
 <div class="x-t wide rv"><span class="ti"><svg class="ic"><use href="#i-bolt"/></svg></span><h3>رؤية 2030</h3><p>برامج وتحفيز لجذب الاستثمارات طويلة المدى.</p></div>
 </div></div></section>
-<section class="sec" id="services"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">خدماتنا</span><h2 class="h2 rv d1">كل ما تحتاجه لتأسيس شركتك في السعودية.. <span class="hl">تحت مظلة واحدة</span></h2><p class=lead>تأسيس الشركات هو محور عملنا، وحوله خدمات تكمّل رحلتك حتى بدء النشاط.</p></div>
+<section class="sec bg-a" id="services"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">خدماتنا</span><h2 class="h2 rv d1">كل ما تحتاجه لتأسيس شركتك في السعودية.. <span class="hl">تحت مظلة واحدة</span></h2><p class=lead>تأسيس الشركات هو محور عملنا، وحوله خدمات تكمّل رحلتك حتى بدء النشاط.</p></div>
 <div class="x-svc"><div class="x-feat rv"><div><span class="eyebrow on-dark">01 · الخدمة الرئيسية</span><h3>تأسيس الشركات</h3><p>اختيار الكيان والنشاط المناسب، وتجهيز الوثائق، وترخيص الاستثمار، وعقد التأسيس والسجل التجاري.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>اختيار الكيان والنشاط</li><li><svg class="ic"><use href="#i-check"/></svg>ترخيص الاستثمار</li><li><svg class="ic"><use href="#i-check"/></svg>عقد التأسيس والسجل التجاري</li></ul><div style="margin-top:26px"><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>ابدأ التأسيس</span></a></div></div><div class="x-fp"><div><span><svg class="ic"><use href="#i-bld"/></svg>السجل التجاري</span><span><svg class="ic"><use href="#i-doc"/></svg>ترخيص الاستثمار</span><span><svg class="ic"><use href="#i-shield"/></svg>الحساب البنكي</span></div></div></div>
 <div class="x-card rv"><div class="ci"><svg class="ic"><use href="#i-doc"/></svg></div><h3><span class="no">02</span>الحساب البنكي للشركة</h3><p>ترتيب فتح الحساب البنكي بعد التأسيس وتجهيز متطلباته.</p></div><div class="x-card rv"><div class="ci"><svg class="ic"><use href="#i-shield"/></svg></div><h3><span class="no">03</span>إقامة المستثمر</h3><p>تنظيم ملف الإقامة وإجراءاتها، ومتابعة قدوم المستثمر.</p></div><div class="x-card rv"><div class="ci"><svg class="ic"><use href="#i-gear"/></svg></div><h3><span class="no">04</span>التشغيل وما بعد التأسيس</h3><p>تعديل العقد، وإعادة تفعيل المنصات عند الحاجة، ومتابعة التراخيص والمتطلبات الدورية.</p></div></div></div></section>
-<section class="sec" style="background:#fff" id="packages"><div class="wrap x-swrap"><div class="x-head c"><span class="eyebrow rv">الباقات</span><h2 class="h2 rv d1">اختر الباقة <span class="hl">المناسبة</span> لمرحلة أعمالك</h2><p class=lead>مساران بحسب طبيعة نشاطك، وثلاثة مستويات في كل مسار.</p></div>
+<section class="sec bg-b" id="packages"><div class="wrap x-swrap"><div class="x-head c"><span class="eyebrow rv">الباقات</span><h2 class="h2 rv d1">اختر الباقة <span class="hl">المناسبة</span> لمرحلة أعمالك</h2><p class=lead>مساران بحسب طبيعة نشاطك، وثلاثة مستويات في كل مسار.</p></div>
 <div class="x-sw rv" role="tablist"><button class="on" data-k="0">استثمار خدمي</button><button data-k="1">استثمار تجاري</button></div>
 <div class="x-pk on rv"><div class="x-pc"><span class="tier">المستوى 01</span><h3>الأساسية</h3><p class="d">للتأسيس النظامي فقط.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>ملف الشركة الأجنبية</li><li><svg class="ic"><use href="#i-check"/></svg>ترخيص الاستثمار</li><li><svg class="ic"><use href="#i-check"/></svg>عقد التأسيس والسجل التجاري</li><li><svg class="ic"><use href="#i-check"/></svg>تفعيل المنصات وتصديق الوثائق</li></ul><a class="btn btn-primary js-cta" href="#" data-target="#contact">اطلب عرض سعر</a></div><div class="x-pc hot"><span class="tier">الأكثر توازنًا</span><h3>الشاملة</h3><p class="d">الأساسية مع التجهيز التشغيلي.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>كل ما في الأساسية</li><li><svg class="ic"><use href="#i-check"/></svg>رخصة بلدية مؤقتة</li><li><svg class="ic"><use href="#i-check"/></svg>تعديل عقد التأسيس</li><li><svg class="ic"><use href="#i-check"/></svg>فتح حساب بنكي ومتابعة ما بعد التأسيس</li></ul><a class="btn btn-primary js-cta" href="#" data-target="#contact">اطلب عرض سعر</a></div><div class="x-pc"><span class="tier">المستوى 03</span><h3>المتكاملة</h3><p class="d">حل كامل حتى إصدار الإقامة.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>كل ما في الشاملة</li><li><svg class="ic"><use href="#i-check"/></svg>إقامة مستثمر واحد</li><li><svg class="ic"><use href="#i-check"/></svg>متابعة حتى اكتمال الإجراء</li></ul><a class="btn btn-primary js-cta" href="#" data-target="#contact">اطلب عرض سعر</a></div></div><div class="x-pk rv"><div class="x-pc"><span class="tier">المستوى 01</span><h3>الأساسية</h3><p class="d">للتأسيس التجاري.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>ملف الشركة الأم</li><li><svg class="ic"><use href="#i-check"/></svg>تجهيز شركتين إضافيتين في دولتين مختلفتين</li><li><svg class="ic"><use href="#i-check"/></svg>ترخيص الاستثمار</li><li><svg class="ic"><use href="#i-check"/></svg>عقد التأسيس والسجل التجاري</li></ul><a class="btn btn-primary js-cta" href="#" data-target="#contact">اطلب عرض سعر</a></div><div class="x-pc hot"><span class="tier">الأكثر توازنًا</span><h3>الشاملة</h3><p class="d">الأساسية مع التجهيز التشغيلي.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>كل ما في الأساسية</li><li><svg class="ic"><use href="#i-check"/></svg>رخصة بلدية مؤقتة وتعديل العقد</li><li><svg class="ic"><use href="#i-check"/></svg>فتح حساب بنكي</li><li><svg class="ic"><use href="#i-check"/></svg>متابعة ما بعد التأسيس</li></ul><a class="btn btn-primary js-cta" href="#" data-target="#contact">اطلب عرض سعر</a></div><div class="x-pc"><span class="tier">المستوى 03</span><h3>المتكاملة</h3><p class="d">الشاملة مع الإقامة.</p><ul><li><svg class="ic"><use href="#i-check"/></svg>كل ما في الشاملة</li><li><svg class="ic"><use href="#i-check"/></svg>إقامة مستثمر واحد</li><li><svg class="ic"><use href="#i-check"/></svg>تنظيم أفضل للملف التجاري</li></ul><a class="btn btn-primary js-cta" href="#" data-target="#contact">اطلب عرض سعر</a></div></div>
 <p class="x-pk-note">تُحدد التفاصيل حسب النشاط وطبيعة الطلب، وتُرسل في عرض سعر مكتوب. تشمل المتكاملة إقامة مستثمر واحد، ولكل مستثمر إضافي رسوم مستقلة.</p></div></section>
-<section class="sec" id="how"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">كيف نعمل</span><h2 class="h2 rv d1">استشارة قريبة منك.. وتنفيذ <span class="hl">مباشر</span> على أرض المملكة</h2></div>
+<section class="sec bg-a" id="how"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">كيف نعمل</span><h2 class="h2 rv d1">استشارة قريبة منك.. وتنفيذ <span class="hl">مباشر</span> على أرض المملكة</h2></div>
 <div class="x-how rv"><div><span class="c">1</span><h3>استشارة من بلدك</h3><p>تبدأ الاستشارة من فرعنا الأقرب إليك، ومنها إسطنبول.</p></div><div><span class="c">2</span><h3>تنفيذ في المملكة</h3><p>ينفّذ فريقنا في المدينة المنورة مباشرة، ويخدم الرياض وجدة والدمام.</p></div><div><span class="c">3</span><h3>فريق ومتابعة واحدة</h3><p>من أول خطوة حتى التسليم، دون تشتيت بين جهات متعددة.</p></div></div></div></section>
-<section class="sec" style="background:var(--lav-2)" id="steps"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">خطوات التأسيس</span><h2 class="h2 rv d1">من الفكرة إلى شركة <span class="hl">جاهزة للعمل</span></h2><p class=lead>ثماني خطوات، وقد تختلف بحسب نوع الشركة وطبيعة النشاط.</p></div>
+<section class="sec bg-n" id="steps"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">خطوات التأسيس</span><h2 class="h2 rv d1">من الفكرة إلى شركة <span class="hl">جاهزة للعمل</span></h2><p class=lead>ثماني خطوات، وقد تختلف بحسب نوع الشركة وطبيعة النشاط.</p></div>
 <div class="x-steps"><div class="x-s rv d1"><span class="big">01</span><h3>استشارة أولية</h3><p>فهم نشاطك وأهدافك.</p></div><div class="x-s rv d2"><span class="big">02</span><h3>اختيار الكيان والنشاط</h3><p>تحديد نوع الكيان والنشاط الأنسب.</p></div><div class="x-s rv d3"><span class="big">03</span><h3>تجهيز الوثائق</h3><p>إعداد الوثائق وتصديقها.</p></div><div class="x-s rv d4"><span class="big">04</span><h3>ترخيص الاستثمار</h3><p>إصدار ترخيص الاستثمار.</p></div><div class="x-s rv d1"><span class="big">05</span><h3>عقد التأسيس والسجل</h3><p>حجز الاسم التجاري وإصدار عقد التأسيس والسجل التجاري.</p></div><div class="x-s rv d2"><span class="big">06</span><h3>منصات الأعمال</h3><p>تفعيل منصات الأعمال الإلكترونية للشركة.</p></div><div class="x-s rv d3"><span class="big">07</span><h3>الحساب البنكي والإقامة</h3><p>فتح الحساب البنكي وترتيب إقامة المستثمر.</p></div><div class="x-s rv d4"><span class="big">08</span><h3>التسليم والمتابعة</h3><p>تسليم الشركة جاهزة، ومتابعة ما بعد التأسيس.</p></div></div><div style="text-align:center;margin-top:34px"><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>ابدأ الآن</span></a></div></div></section>
-<section class="sec" id="activities"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">الأنشطة وأنواع الشركات</span><h2 class="h2 rv d1">نشاطك <span class="hl">يحدد مسارك</span>.. ونحدد معك الأنسب</h2></div>
+<section class="sec bg-b" id="activities"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">الأنشطة وأنواع الشركات</span><h2 class="h2 rv d1">نشاطك <span class="hl">يحدد مسارك</span>.. ونحدد معك الأنسب</h2></div>
 <div class="x-sec rv"><div><svg class="ic"><use href="#i-trend"/></svg>التجارة والاستيراد والتصدير</div><div><svg class="ic"><use href="#i-life"/></svg>المطاعم والضيافة</div><div><svg class="ic"><use href="#i-bld"/></svg>العقارات والمقاولات</div><div><svg class="ic"><use href="#i-shield"/></svg>الصحة والعيادات</div><div><svg class="ic"><use href="#i-bolt"/></svg>التقنية والتسويق</div><div><svg class="ic"><use href="#i-gear"/></svg>الصناعة</div><div><svg class="ic"><use href="#i-doc"/></svg>الخدمات المهنية</div><div><svg class="ic"><use href="#i-globe"/></svg>أنشطة أخرى</div></div>
 <div class="x-diff rv"><div><b>نشاط خدمي</b>باقات مناسبة للأنشطة الخدمية، بمتطلبات أخف.</div><div><b>نشاط تجاري</b>باقات مخصصة للأنشطة التجارية، وفق متطلبات أوسع.</div></div></div></section>
-<section class="sec" id="whyus"><div class="wrap"><div class="x-us rv"><div><span class="eyebrow on-dark">لماذا مرسى الأعمال؟</span><h2 class="h2">خبرة <span class="hl">تُقاس</span> بالنتائج</h2><p class="lead">نرافقك بوضوح وفريق واحد من أول خطوة حتى بدء النشاط.</p><div style="margin-top:26px"><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>احجز استشارتك</span></a></div></div>
+<section class="sec bg-a" id="whyus"><div class="wrap"><div class="x-us rv"><div><span class="eyebrow on-dark">لماذا مرسى الأعمال؟</span><h2 class="h2">خبرة <span class="hl">تُقاس</span> بالنتائج</h2><p class="lead">نرافقك بوضوح وفريق واحد من أول خطوة حتى بدء النشاط.</p><div style="margin-top:26px"><a class="btn btn-cta js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>احجز استشارتك</span></a></div></div>
 <div class="x-us-l"><div><b>01</b><h3>خبرة متخصصة</h3><p>أكثر من 15 عامًا في تأسيس الشركات الأجنبية.</p></div><div><b>02</b><h3>خدمة متكاملة</h3><p>من الاستشارة حتى التشغيل مع فريق واحد.</p></div><div><b>03</b><h3>وضوح مكتوب</h3><p>عرض سعر مكتوب قبل البدء، ومتابعة برقم طلب.</p></div><div><b>04</b><h3>حضور فعلي</h3><p>فروع في المدينة المنورة وإسطنبول والقاهرة ولندن.</p></div></div></div></div></section>
-<section class="sec reviews" style="background:#fff" id="reviews" aria-labelledby="rev-t">
+<section class="sec reviews bg-b" id="reviews" aria-labelledby="rev-t">
   <div class="wrap">
     <div class="rev-head">
       <div class="rev-head-in">
@@ -1197,9 +1253,9 @@ body.bar-on .wa-float{opacity:1;visibility:visible;transform:none}
 
 
 <!-- 12 · FINAL CTA -->
-<section class="sec" id="branches"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">فروعنا</span><h2 class="h2 rv d1">حيث تكون، <span class="hl">نكون</span></h2></div>
+<section class="sec bg-a" id="branches"><div class="wrap"><div class="x-head c"><span class="eyebrow rv">فروعنا</span><h2 class="h2 rv d1">حيث تكون، <span class="hl">نكون</span></h2></div>
 <div class="x-br rv"><div class="x-b main"><svg class="ic"><use href="#i-pin"/></svg><div><b>المدينة المنورة</b><span>المقر الرئيسي · التنفيذ</span></div></div><div class="x-b "><svg class="ic"><use href="#i-pin"/></svg><div><b>إسطنبول</b><span>الاستشارة</span></div></div><div class="x-b "><svg class="ic"><use href="#i-pin"/></svg><div><b>القاهرة</b><span>فرع</span></div></div><div class="x-b "><svg class="ic"><use href="#i-pin"/></svg><div><b>لندن</b><span>فرع</span></div></div></div></div></section>
-<section class="sec" id="contact" style="padding-top:20px"><div class="wrap"><div class="x-ct rv"><div class="x-ct-l"><span class="eyebrow on-dark">التواصل</span><h2 class="h2">ابدأ <span class="hl">استشارتك</span> اليوم</h2><p>اترك بياناتك وسيتواصل معك أحد خبرائنا خلال ساعات العمل.</p>
+<section class="sec bg-c" id="contact"><div class="wrap"><div class="x-ct rv"><div class="x-ct-l"><span class="eyebrow on-dark">التواصل</span><h2 class="h2">ابدأ <span class="hl">استشارتك</span> اليوم</h2><p>اترك بياناتك وسيتواصل معك أحد خبرائنا خلال ساعات العمل.</p>
 <ul><li><svg class="ic"><use href="#i-phone"/></svg><span class="ltr">+966 54 590 9919</span></li><li><svg class="ic"><use href="#i-chat"/></svg><span class="ltr">Investment@bmarsa.com</span></li><li><svg class="ic"><use href="#i-pin"/></svg>المدينة المنورة · الأحد إلى الخميس</li></ul><div style="margin-top:30px"><a class="btn btn-light js-wa" href="#">واتساب مباشر</a></div></div>
 <div class="x-ct-r"><div class="form-card"><form class="lead" novalidate>
         <h3>ابدأ استشارتك</h3>
@@ -1216,8 +1272,8 @@ body.bar-on .wa-float{opacity:1;visibility:visible;transform:none}
         <button class="btn btn-primary btn-block submit" type="submit">أرسل الطلب <svg class="ic arr"><use href="#i-arr"/></svg><span class="spin"></span></button>
         <p class="privacy"><svg class="ic"><use href="#i-lock"/></svg><span>سيتم استخدام بياناتك للتواصل معك بخصوص طلبك فقط، وفق <a href="../../privacy.html">سياسة الخصوصية</a>.</span></p>
       </form></div></div></div></div></section>
-<section class="sec" id="faq" style="background:#fff"><div class="wrap x-faq"><div class="x-head c"><span class="eyebrow rv">الأسئلة الشائعة</span><h2 class="h2 rv d1">أسئلة المستثمرين.. <span class="hl">وإجاباتنا</span></h2></div><div class="faq-list rv" id="faqList"><div class="qa open"><button class="q" type="button" aria-expanded="true" aria-controls="fa0">هل يمكنني تملّك شركتي بالكامل؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa0"><div class="a-in"><p class="a">نعم، بملكية أجنبية تصل إلى 100% بحسب النشاط.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa1">هل يلزمني السفر إلى السعودية للتأسيس؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa1"><div class="a-in"><p class="a">تبدأ الإجراءات من بلدك، ونحدد معك ما يتطلب حضورك.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa2">ما الوثائق المطلوبة؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa2"><div class="a-in"><p class="a">تُحدد حسب النشاط ونوع الشركة، وتصلك قائمة واضحة بعد الاستشارة.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa3">ما الفرق بين الباقات؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa3"><div class="a-in"><p class="a">الأساسية للتأسيس، والشاملة تضيف التجهيز التشغيلي والحساب البنكي، والمتكاملة تضيف الإقامة.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa4">كم تبلغ التكلفة والمدة؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa4"><div class="a-in"><p class="a">تُحدد حسب طبيعة الشركة والنشاط وتُرسل في عرض سعر مكتوب.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa5">هل تتابعون بعد التأسيس؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa5"><div class="a-in"><p class="a">نعم، عبر خدمات ما بعد التأسيس.</p></div></div></div></div></div></section>
-</main>
+<section class="sec bg-b" id="faq" style="background:#fff"><div class="wrap x-faq"><div class="x-head c"><span class="eyebrow rv">الأسئلة الشائعة</span><h2 class="h2 rv d1">أسئلة المستثمرين.. <span class="hl">وإجاباتنا</span></h2></div><div class="faq-list rv" id="faqList"><div class="qa open"><button class="q" type="button" aria-expanded="true" aria-controls="fa0">هل يمكنني تملّك شركتي بالكامل؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa0"><div class="a-in"><p class="a">نعم، بملكية أجنبية تصل إلى 100% بحسب النشاط.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa1">هل يلزمني السفر إلى السعودية للتأسيس؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa1"><div class="a-in"><p class="a">تبدأ الإجراءات من بلدك، ونحدد معك ما يتطلب حضورك.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa2">ما الوثائق المطلوبة؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa2"><div class="a-in"><p class="a">تُحدد حسب النشاط ونوع الشركة، وتصلك قائمة واضحة بعد الاستشارة.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa3">ما الفرق بين الباقات؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa3"><div class="a-in"><p class="a">الأساسية للتأسيس، والشاملة تضيف التجهيز التشغيلي والحساب البنكي، والمتكاملة تضيف الإقامة.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa4">كم تبلغ التكلفة والمدة؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa4"><div class="a-in"><p class="a">تُحدد حسب طبيعة الشركة والنشاط وتُرسل في عرض سعر مكتوب.</p></div></div></div><div class="qa"><button class="q" type="button" aria-expanded="false" aria-controls="fa5">هل تتابعون بعد التأسيس؟<span class="pm"><svg class="ic"><use href="#i-plus"/></svg></span></button><div class="a-wrap" id="fa5"><div class="a-in"><p class="a">نعم، عبر خدمات ما بعد التأسيس.</p></div></div></div></div></div></section>
+<section class="x-band"><div class="wrap"><div><h2>جاهز لتأسيس شركتك في السعودية؟</h2><p>احجز استشارتك وسيتواصل معك أحد خبرائنا.</p></div><a class="btn btn-light js-cta" href="#" data-target="#contact"><svg class="ic wa-ic" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>احجز استشارتك</span></a></div></section></main>
 
 <!-- 13 · FOOTER -->
 </main>
